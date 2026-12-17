@@ -1,0 +1,64 @@
+version = 1
+
+# Documentation, configuration and lock files; source files carry their own SPDX header.
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Hydro-Québec"
+SPDX-License-Identifier = "MIT"
+
+# The header sits in an HTML comment of the first Markdown cell, which REUSE cannot parse in JSON.
+[[annotations]]
+path = "analysis/*.ipynb"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Hydro-Québec"
+SPDX-License-Identifier = "MIT"
+
+# Hydro-Québec contributions are CC BY-NC 4.0; the data of other organizations keep their original licence.
+[[annotations]]
+path = ["data/**", "results/**", "analysis/figures/**"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Hydro-Québec", "Third-party data providers listed in NOTICE"]
+SPDX-License-Identifier = "CC-BY-NC-4.0 AND CC-BY-4.0 AND CC0-1.0 AND OGL-Canada-2.0"
+
+[[annotations]]
+path = ["data/splits/**", "data/basins.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Hydro-Québec"
+SPDX-License-Identifier = "CC-BY-NC-4.0"
+
+[[annotations]]
+path = ["data/attributes/**", "data/graph/**"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Hydro-Québec", "SWORD developers (Altenau et al.)"]
+SPDX-License-Identifier = "CC-BY-NC-4.0 AND CC-BY-4.0"
+
+[[annotations]]
+path = "data/time_series/hydro-quebec_*.nc"
+precedence = "override"
+SPDX-FileCopyrightText = ["Hydro-Québec", "Copernicus Climate Change Service", "NASA/CNES"]
+SPDX-License-Identifier = "CC-BY-NC-4.0 AND CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = "data/time_series/usgs_*.nc"
+precedence = "override"
+SPDX-FileCopyrightText = ["U.S. Geological Survey", "Copernicus Climate Change Service", "NASA/CNES"]
+SPDX-License-Identifier = "CC0-1.0 AND CC-BY-4.0"
+
+[[annotations]]
+path = "data/time_series/eccc_*.nc"
+precedence = "override"
+SPDX-FileCopyrightText = ["Environment and Climate Change Canada", "Copernicus Climate Change Service", "NASA/CNES"]
+SPDX-License-Identifier = "OGL-Canada-2.0 AND CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = "data/time_series/cehq_*.nc"
+precedence = "override"
+SPDX-FileCopyrightText = ["Centre d'expertise hydrique du Québec", "Copernicus Climate Change Service", "NASA/CNES"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = "results/swot_discharge_product/**"
+precedence = "override"
+SPDX-FileCopyrightText = "NASA/CNES"
+SPDX-License-Identifier = "CC0-1.0"

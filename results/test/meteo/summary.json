@@ -1,0 +1,29 @@
+{
+  "model": "meteo",
+  "config": "results/cv/meteo/config.yml",
+  "seed": 16767,
+  "epochs_trained": 20,
+  "n_train_stations": 232,
+  "evaluation_period": [
+    "2024-03-26",
+    "2026-05-31"
+  ],
+  "observed_discharge": "raw Q_cms from data/time_series (no cleaning)",
+  "pooled_test_metrics": {
+    "n_stations": 13,
+    "mean_nse": 0.4909,
+    "median_nse": 0.472,
+    "mean_kge": 0.5389,
+    "median_kge": 0.5963,
+    "mean_nnse": 0.6802,
+    "median_nnse": 0.6544,
+    "mean_r": 0.7498,
+    "median_r": 0.8162,
+    "mean_alpha": 0.827,
+    "median_alpha": 0.7399,
+    "mean_beta": 0.9566,
+    "median_beta": 0.9776,
+    "pct_nse_gt_0": 100.0,
+    "pct_nse_gt_0.5": 46.2
+  }
+}

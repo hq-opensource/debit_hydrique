@@ -1,0 +1,53 @@
+Virtual stream gauges: predicting discharge in ungauged rivers using SWOT observations and graph neural networks
+
+The code is licensed under the MIT License (LICENSE). The data in data/ and results/ combine the
+sources below, and each part keeps the licence of the organization that produced it. Creative
+Commons Attribution-NonCommercial 4.0 International (LICENSES/CC-BY-NC-4.0.txt) applies only to the
+contributions of Hydro-Québec (its discharge records and the work produced for this study). The data
+of the other organizations are not Hydro-Québec data and remain under their original licence; reuse
+must give the attribution listed for each source. The data are provided "as is", without warranty.
+
+SWOT Level 2 KaRIn High Rate River Single Pass, reach product, version D (L2_HR_RiverSP)
+  Provider: NASA Jet Propulsion Laboratory and CNES, distributed by PO.DAAC
+  Terms:    CC0 1.0 Universal (LICENSES/CC0-1.0.txt)
+  Credit:   SWOT L2_HR_RiverSP reach product, version D, PO.DAAC, CA, USA
+
+SWOT Level 4 river discharge, version 3 (results/swot_discharge_product/)
+  Provider: NASA, distributed by NASA Earthdata (PO.DAAC)
+  Terms:    CC0 1.0 Universal (LICENSES/CC0-1.0.txt)
+  Credit:   SWOT_L4_HR_RiverSP discharge, version 3, PO.DAAC, CA, USA
+
+SWOT River Database (SWORD), version 17b
+  Provider: Altenau, E. H., Pavelsky, T. M., Durand, M. T., Yang, X., Frasson, R. P. d. M.,
+            and Bendezu, L.
+  Terms:    Creative Commons Attribution 4.0 International (LICENSES/CC-BY-4.0.txt)
+  Credit:   SWOT River Database (SWORD) v17b, Zenodo, doi:10.5281/zenodo.15299138
+
+ERA5 daily statistics on single levels
+  Provider: Copernicus Climate Change Service (C3S), Climate Data Store
+  Terms:    Creative Commons Attribution 4.0 International (LICENSES/CC-BY-4.0.txt)
+  Credit:   Contains modified Copernicus Climate Change Service information [2023-2026].
+            Neither the European Commission nor ECMWF is responsible for any use of this
+            information.
+
+Daily discharge, 148 stations (data/time_series/usgs_*.nc)
+  Provider: U.S. Geological Survey, National Water Information System
+  Terms:    CC0 1.0 Universal (LICENSES/CC0-1.0.txt)
+  Credit:   U.S. Geological Survey, National Water Information System
+
+Daily discharge, 35 stations (data/time_series/eccc_*.nc)
+  Provider: Environment and Climate Change Canada, Water Survey of Canada
+  Terms:    Open Government Licence - Canada, version 2.0 (LICENSES/OGL-Canada-2.0.txt,
+            https://open.canada.ca/en/open-government-licence-canada)
+  Credit:   Contains information licensed under the Open Government Licence – Canada.
+
+Daily discharge, 50 stations (data/time_series/cehq_*.nc)
+  Provider: Centre d'expertise hydrique du Québec, Gouvernement du Québec
+  Terms:    Creative Commons Attribution 4.0 International (LICENSES/CC-BY-4.0.txt)
+  Credit:   Source: Centre d'expertise hydrique du Québec
+
+Daily discharge, 12 stations (data/time_series/hydro-quebec_*.nc)
+  Provider: Hydro-Québec, open data
+            (https://donnees.hydroquebec.com/explore/assets/donnees-hydrometeorologiques/)
+  Terms:    Creative Commons Attribution-NonCommercial 4.0 International (LICENSES/CC-BY-NC-4.0.txt)
+  Credit:   Source: Hydro-Québec

@@ -1,0 +1,31 @@
+{
+  "model": "fusion",
+  "n_folds": 5,
+  "pooled_cv_metrics": {
+    "n_stations": 142,
+    "mean_nse": 0.4792,
+    "median_nse": 0.6638,
+    "mean_kge": 0.5822,
+    "median_kge": 0.6918,
+    "mean_nnse": 0.7153,
+    "median_nnse": 0.7484,
+    "mean_r": 0.8404,
+    "median_r": 0.8709,
+    "mean_alpha": 0.922,
+    "median_alpha": 0.8672,
+    "mean_beta": 0.9957,
+    "median_beta": 0.9773,
+    "pct_nse_gt_0": 91.5,
+    "pct_nse_gt_0.5": 74.6
+  },
+  "cv_best_epochs": {
+    "per_fold": [
+      20,
+      10,
+      38,
+      39,
+      22
+    ],
+    "mean": 25.8
+  }
+}

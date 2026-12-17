@@ -1,0 +1,42 @@
+# Add the Zenodo DOI (identifiers) and repository-code after the first GitHub release.
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the manuscript below and this repository."
+type: software
+title: "Virtual stream gauges: code and data for discharge prediction from SWOT observations and graph neural networks"
+abstract: >-
+  Code, dataset and results of the manuscript "Virtual stream gauges: predicting discharge in ungauged rivers
+  using SWOT observations and graph neural networks". LSTM and graph attention LSTM (GAT-LSTM) models estimate
+  daily discharge from SWOT observations, ERA5 meteorological forcings and the SWORD river network.
+authors:
+  - name: "Hydro-Québec"
+  - family-names: "Faucher"
+    given-names: "Laurent"
+  - family-names: "Truchon"
+    given-names: "Eric"
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-NC-4.0
+keywords:
+  - hydrology
+  - SWOT
+  - graph neural network
+  - LSTM
+  - streamflow
+  - virtual gauges
+preferred-citation:
+  type: unpublished
+  title: "Virtual stream gauges: predicting discharge in ungauged rivers using SWOT observations and graph neural networks"
+  authors:
+    - family-names: "Faucher"
+      given-names: "Laurent"
+    - family-names: "Larouche"
+      given-names: "Alexandre"
+    - family-names: "De Sève"
+      given-names: "Danielle"
+    - family-names: "Truchon"
+      given-names: "Eric"
+    - family-names: "Haguma"
+      given-names: "Didier"
+  year: 2026
+  notes: "Submitted to Hydrology and Earth System Sciences"

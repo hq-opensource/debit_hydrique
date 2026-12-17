@@ -1,0 +1,29 @@
+{
+  "model": "sat",
+  "config": "results/cv/sat/config.yml",
+  "seed": 11625,
+  "epochs_trained": 17,
+  "n_train_stations": 232,
+  "evaluation_period": [
+    "2024-03-26",
+    "2026-05-31"
+  ],
+  "observed_discharge": "raw Q_cms from data/time_series (no cleaning)",
+  "pooled_test_metrics": {
+    "n_stations": 13,
+    "mean_nse": 0.2854,
+    "median_nse": 0.2246,
+    "mean_kge": 0.3691,
+    "median_kge": 0.4273,
+    "mean_nnse": 0.595,
+    "median_nnse": 0.5632,
+    "mean_r": 0.6398,
+    "median_r": 0.6208,
+    "mean_alpha": 0.6396,
+    "median_alpha": 0.6922,
+    "mean_beta": 0.8152,
+    "median_beta": 0.7837,
+    "pct_nse_gt_0": 84.6,
+    "pct_nse_gt_0.5": 23.1
+  }
+}

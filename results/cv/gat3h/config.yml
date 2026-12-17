@@ -1,0 +1,36 @@
+# GAT-LSTM (3 hops): hyperparameters selected by spatial cross-validation
+seq_length: 260
+target: Q_cms
+lstm_hidden: 576
+lstm_layers: 2
+lstm_dropout: 0.482100639508816
+static_mode: encoder
+static_dim: 256
+embed_dim: 32
+gnn_type: gat
+layer_mode: flow
+n_hops: 3
+gnn_hidden: 192
+gnn_heads: 2
+gnn_dropout: 0.22340952128344638
+lr: 0.005155890212159221
+lr_schedule: cosine
+lr_min: 0.00026520757436240003
+warmup_epochs: 3
+warmup_frac: 0.1
+warmup_start_factor: 0.1
+batch_size: 8
+grad_clip: 1.0
+epochs: 50
+loss: nse_w
+nse_loss_eps: 0.1
+augment_factor: 5.426100863399397
+augment_quantile: 0.975
+dynamic_features: [tp, sd, v10, u10, tcc, wse, width, sin_doy, cos_doy, h_approx,
+  dark_frac, slope, tcwv, e, sp, d2m, cape, pev, tmin, swot_avail, slope_u, ice_clim_clean]
+static_features: [log10_uparea, elevation_m, lakeflag, width_avg, reach_lon, reach_lat]
+edge_attributes: [inv_dist]
+conv_type: gat
+concat_heads: false
+weight_decay: 0.0040947522142764274
+seed: 95104

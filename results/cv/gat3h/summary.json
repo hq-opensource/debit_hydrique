@@ -1,0 +1,31 @@
+{
+  "model": "gat3h",
+  "n_folds": 5,
+  "pooled_cv_metrics": {
+    "n_stations": 142,
+    "mean_nse": 0.4122,
+    "median_nse": 0.7009,
+    "mean_kge": 0.5654,
+    "median_kge": 0.6959,
+    "mean_nnse": 0.7301,
+    "median_nnse": 0.7698,
+    "mean_r": 0.8723,
+    "median_r": 0.8905,
+    "mean_alpha": 0.958,
+    "median_alpha": 0.8825,
+    "mean_beta": 1.0418,
+    "median_beta": 0.9747,
+    "pct_nse_gt_0": 92.3,
+    "pct_nse_gt_0.5": 76.8
+  },
+  "cv_best_epochs": {
+    "per_fold": [
+      22,
+      38,
+      49,
+      26,
+      26
+    ],
+    "mean": 32.2
+  }
+}

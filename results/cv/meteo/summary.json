@@ -1,0 +1,31 @@
+{
+  "model": "meteo",
+  "n_folds": 5,
+  "pooled_cv_metrics": {
+    "n_stations": 142,
+    "mean_nse": 0.4115,
+    "median_nse": 0.6164,
+    "mean_kge": 0.5376,
+    "median_kge": 0.6174,
+    "mean_nnse": 0.6871,
+    "median_nnse": 0.7227,
+    "mean_r": 0.8219,
+    "median_r": 0.8586,
+    "mean_alpha": 0.9173,
+    "median_alpha": 0.8561,
+    "mean_beta": 0.9898,
+    "median_beta": 0.9676,
+    "pct_nse_gt_0": 86.6,
+    "pct_nse_gt_0.5": 63.4
+  },
+  "cv_best_epochs": {
+    "per_fold": [
+      7,
+      24,
+      26,
+      28,
+      14
+    ],
+    "mean": 19.8
+  }
+}

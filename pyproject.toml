@@ -1,0 +1,107 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swot-gnn-virtual-gauges"
+version = "1.0.0"
+description = "Virtual stream gauges from SWOT observations with a graph attention LSTM (GAT-LSTM)."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE", "LICENSES/*", "NOTICE"]
+authors = [
+    { name = "Hydro-Québec" },
+    { name = "Laurent Faucher" },
+    { name = "Eric Truchon" },
+]
+maintainers = [{ name = "Hydro-Québec" }]
+keywords = ["hydrology", "SWOT", "graph neural network", "LSTM", "streamflow", "virtual gauges"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Hydrology",
+]
+dependencies = [
+    "torch>=2.13",
+    "torch_geometric>=2.6",
+    "neuralhydrology>=1.13",
+    "numpy>=2.0",
+    "pandas>=3.0",
+    "xarray>=2026.4",
+    "netcdf4>=1.7",
+    "scipy>=1.17",
+    "statsmodels>=0.14.5",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+analysis = [
+    "matplotlib>=3.8",
+    "geopandas>=1.0",
+    "jupyterlab>=4.0",
+    "ipykernel>=6.0",
+]
+
+[dependency-groups]
+analysis = ["swot-gnn-virtual-gauges[analysis]"]
+dev = [
+    "ruff",
+    "mypy",
+    "nbstripout",
+    "pip-audit",
+    "pip-licenses",
+    "reuse",
+    "vulture",
+    "uv",
+    "pre-commit",
+    "cyclonedx-bom",
+    "zizmor",
+    "deptry",
+]
+
+# Scripts are run from the repository; no importable package yet.
+[tool.setuptools]
+packages = []
+
+[tool.deptry]
+# Scripts import sibling modules by name; netcdf4 is the xarray backend; JupyterLab runs the notebooks.
+known_first_party = ["utils", "evaluate", "gat_lstm", "nh_dataset"]
+
+[tool.deptry.per_rule_ignores]
+DEP002 = ["netcdf4", "jupyterlab", "ipykernel"]
+
+[tool.mypy]
+python_version = "3.12"
+disallow_untyped_defs = true
+ignore_missing_imports = true
+files = ["analysis/utils.py", "models", "preprocessing"]
+
+[tool.ruff]
+line-length = 119
+indent-width = 4
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E", "W", "F", "I", "N", "D", "ANN", "ERA", "ARG", "T20", "FIX", "TD", "E722", "BLE", "B904", "TRY",
+    "C90", "PLR0912", "PLR0913", "PLR0915", "B", "UP", "SIM", "RET", "PT", "PTH", "S", "TID252", "E401",
+]
+
+# Class docstrings document the constructor arguments (Google style).
+ignore = ["D107"]
+
+[tool.ruff.lint.per-file-ignores]
+# Notebooks print their results and assert the content of the results files.
+"analysis/*.ipynb" = ["S101", "T201"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.flake8-tidy-imports]
+ban-relative-imports = "all"

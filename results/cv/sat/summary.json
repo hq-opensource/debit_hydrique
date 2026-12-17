@@ -1,0 +1,31 @@
+{
+  "model": "sat",
+  "n_folds": 5,
+  "pooled_cv_metrics": {
+    "n_stations": 142,
+    "mean_nse": 0.1547,
+    "median_nse": 0.3437,
+    "mean_kge": 0.3841,
+    "median_kge": 0.4503,
+    "mean_nnse": 0.5859,
+    "median_nnse": 0.6038,
+    "mean_r": 0.6608,
+    "median_r": 0.662,
+    "mean_alpha": 0.776,
+    "median_alpha": 0.724,
+    "mean_beta": 0.935,
+    "median_beta": 0.87,
+    "pct_nse_gt_0": 83.8,
+    "pct_nse_gt_0.5": 22.5
+  },
+  "cv_best_epochs": {
+    "per_fold": [
+      11,
+      19,
+      21,
+      8,
+      27
+    ],
+    "mean": 17.2
+  }
+}

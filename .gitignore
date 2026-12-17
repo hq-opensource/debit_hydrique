@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+runs/
+*.pt
+processed_data/
+processed_data_work/
+
+# Environments and secrets
+.env
+.env.*
+.venv/
+venv/
+ssl/
+
+# Internal tooling, never published
+.devcontainer/
+*.sif
+*.simg
+
+# Internal compliance material
+os-prep/
+temp/
+open_source_report/
+*compliance_report*
+*remediation_plan*
+*publication_record*

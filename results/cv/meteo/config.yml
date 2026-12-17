@@ -1,0 +1,23 @@
+# Meteo-LSTM: hyperparameters selected by spatial cross-validation (NeuralHydrology)
+model: cudalstm
+head: regression
+output_activation: linear
+optimizer: Adam
+loss: NSE
+target_variables: [Q_log]
+seq_length: 300
+predict_last_n: 1
+hidden_size: 297
+initial_forget_bias: 1
+output_dropout: 0.2068969590014727
+learning_rate: {0: 0.0011337497092117088}
+batch_size: 32
+clip_gradient_norm: 4.388764977174144
+epochs: 40
+seed: 16767
+train_start_date: 01/06/2023
+train_end_date: 31/05/2026
+dynamic_inputs: [tp, ssrd, strd, e, u10, v10, sp, d2m, tcc, sd, cape, tcwv, pev, tmax,
+  tmin, sin_doy, cos_doy]
+static_attributes: [log10_uparea, length_km, slope_avg, width_avg, elevation_m, lakeflag,
+  x_km, y_km, sinuosity]
